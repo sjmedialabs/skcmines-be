@@ -1,0 +1,190 @@
+/* Main Page Heading */
+.products-section-three-main-head {
+  font-family: 'Roboto', sans-serif;
+  font-size: 25px;
+  font-weight: 400;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+/* Buttons */
+.products-page-sectionThree-button {
+  margin-top: 20px;
+  height: 35px;
+  width: 110px;
+  background-color: #007bff;
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.products-page-sectionThree-button:hover {
+  background-color: #0056b3;
+}
+
+/* Container */
+.products-page-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Sections Titles */
+h2 {
+  font-size: 20px;
+  font-weight: 500;
+  color: #007bff;
+  margin-top: 40px;
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+/* Input Rows */
+.points-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+/* Input Fields */
+input, textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Labels */
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+/* Add Point Button */
+button[type="button"]:not(.products-page-sectionThree-button) {
+  height: 30px;
+  padding: 0 10px;
+  background-color: #28a745;
+  color: white;
+  font-size: 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button[type="button"]:not(.products-page-sectionThree-button):hover {
+  background-color: #1e7e34;
+}
+
+/* Existing Products Section */
+.products-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.product-card-wrapper {
+  width: calc(33.333% - 20px);
+}
+
+.thirdPage-product-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #fff;
+  transition: 0.3s;
+}
+
+.thirdPage-product-card:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.thirdPage-product-img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.thirdPage-product-body {
+  padding: 10px;
+}
+
+.thirdPage-product-body h5 {
+  font-size: 16px;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+.thirdPage-product-body p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+/* Product Card Actions */
+.product-card-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.product-card-actions button {
+  height: 30px;
+  padding: 0 8px;
+  border-radius: 5px;
+  font-size: 12px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.product-card-actions button:first-child {
+  background-color: #ffc107;
+  color: #212529;
+}
+
+.product-card-actions button:first-child:hover {
+  background-color: #e0a800;
+}
+
+.product-card-actions button:last-child {
+  background-color: #dc3545;
+  color: #fff;
+}
+
+.product-card-actions button:last-child:hover {
+  background-color: #c82333;
+}
+
+/* Error Message Container */
+.products-page-error-message-container {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.products-page-error-message-container img {
+  width: 200px;
+  margin-bottom: 20px;
+}
+
+.products-page-error-message-container button {
+  height: 35px;
+  padding: 0 15px;
+  background-color: #007bff;
+  color: white;
+  font-size: 14px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.products-page-error-message-container button:hover {
+  background-color: #0056b3;
+}

@@ -1,0 +1,61 @@
+/* Container for upload input */
+.input-file-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 2px dashed #d1d1d1;
+    border-radius: 8px;
+    padding: 20px;
+    cursor: pointer;
+    transition: border-color 0.3s ease, background-color 0.3s ease;
+    width: 320px;
+    margin: 10px 0;
+}
+
+.input-file-container:hover {
+    border-color: #007bff;
+    background-color: #f8f9fa;
+}
+
+/* Upload text styling */
+.input-field-text-styling {
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    color: #555;
+    margin-top: 8px;
+}
+
+/* Uploaded video preview section */
+.video-preview-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 10px;
+}
+
+.video-preview-container p {
+    font-family: 'Roboto', sans-serif;
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+.video-preview {
+    max-width: 300px;
+    max-height: 200px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+/* Error & loading feedback */
+.upload-error-message {
+    color: red;
+    font-family: 'Roboto', sans-serif;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.upload-loading-spinner {
+    margin-top: 8px;
+}
