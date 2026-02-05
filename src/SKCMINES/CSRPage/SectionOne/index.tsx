@@ -176,7 +176,7 @@ description</Label>
           editor={ClassicEditor}
           data={inputData.
 description}
-          onChange={(event, editor) => {
+          onChange={(_event, editor) => {
             const htmlData = editor.getData(); // keep HTML
             console.log(event);
             const plainText = htmlData.replace(/<[^>]*>/g, "").trim(); // count text only

@@ -162,7 +162,7 @@ const HomePageSectionTwo: React.FC = () => {
   <CKEditor
     editor={ClassicEditor}
     data={inputData.discription}
-    onChange={(event, editor) => {
+    onChange={(_event, editor) => {
       const data = editor.getData();
       console.log({ event, editor, data });
 

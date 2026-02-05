@@ -158,7 +158,7 @@ const CSRPageSectionTwo: React.FC = () => {
         <CKEditor
           editor={ClassicEditor}
           data={inputData.description}
-          onChange={(event, editor) => {
+          onChange={(_event, editor) => {
             const htmlData = editor.getData(); // keep HTML for DB
             console.log(event);
             const plainText = htmlData.replace(/<[^>]*>/g, "").trim(); // count chars only

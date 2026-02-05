@@ -67,6 +67,7 @@ const ContactPageSectionTwo = lazy(() => import("./SKCMINES/ConactPage/SectionTw
 
 // Location Page
 const LocationPage = lazy(() => import("./SKCMINES/LocationPage"));
+const SEOPage = lazy(() => import("./SKCMINES/SEOPage"));
 
 const Forgotpassword = lazy(() => import("./components/forgotpassword"));
 const ResetPassword = lazy(() => import("./components/resetPassword"));
@@ -137,6 +138,8 @@ export default function App() {
 
             {/* Location */}
             <Route path="/location" element={<LocationPage />} />
+            {/* SEO */}
+            <Route path="/seo" element={<SEOPage />} />
 
             {/* Forms */}
             <Route path="/form-elements" element={<FormElements />} />

@@ -228,7 +228,7 @@ const ProductsPageSectionThree: React.FC = () => {
           <CKEditor
             editor={ClassicEditor}
             data={bannerDescription}
-            onChange={(event, editor) => setBannerDescription(editor.getData())}
+            onChange={(_event, editor) => setBannerDescription(editor.getData())}
             config={{ toolbar: ["bold", "italic", "link", "bulletedList", "numberedList"] }}
           />
           <Label>Background Image</Label>
@@ -242,7 +242,7 @@ const ProductsPageSectionThree: React.FC = () => {
           <CKEditor
             editor={ClassicEditor}
             data={sectionOneDescription}
-            onChange={(event, editor) => setSectionOneDescription(editor.getData())}
+            onChange={(_event, editor) => setSectionOneDescription(editor.getData())}
             config={{ toolbar: ["bold", "italic", "link", "bulletedList", "numberedList"] }}
           />
           <Label>Image</Label>
@@ -256,7 +256,7 @@ const ProductsPageSectionThree: React.FC = () => {
           <CKEditor
             editor={ClassicEditor}
             data={sectionTwoDescription}
-            onChange={(event, editor) => setSectionTwoDescription(editor.getData())}
+            onChange={(_event, editor) => setSectionTwoDescription(editor.getData())}
             config={{ toolbar: ["bold", "italic", "link", "bulletedList", "numberedList"] }}
           />
 
@@ -269,7 +269,7 @@ const ProductsPageSectionThree: React.FC = () => {
               <CKEditor
                 editor={ClassicEditor}
                 data={sub.subProductdescription}
-                onChange={(event, editor) => updateSubProduct(index, "subProductdescription", editor.getData())}
+                onChange={(_event, editor) => updateSubProduct(index, "subProductdescription", editor.getData())}
                 config={{ toolbar: ["bold", "italic", "link", "bulletedList", "numberedList"] }}
               />
               <Label>Image</Label>

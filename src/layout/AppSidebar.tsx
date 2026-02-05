@@ -108,6 +108,12 @@ const navItems: NavItem[] = [
     subItems: [{ name: "Locations", path: "/location", pro: false },
     ],
   }
+  ,
+  {
+    name: "SEO",
+    icon: <TableIcon />,
+    subItems: [{ name: "SEO Settings", path: "/seo", pro: false }],
+  }
 ];
 
 const AppSidebar: React.FC = () => {

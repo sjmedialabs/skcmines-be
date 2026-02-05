@@ -186,7 +186,7 @@ const HomePageSectionOne: React.FC = () => {
           <CKEditor
             editor={ClassicEditor}
             data={formData.subTitle}
-            onChange={(event,editor) => {
+            onChange={(_event,editor) => {
               const data = editor.getData();
               const plainText = data.replace(/<[^>]+>/g, '');
               if (plainText.length <= 250) {

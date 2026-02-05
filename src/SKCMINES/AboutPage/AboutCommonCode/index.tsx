@@ -169,7 +169,7 @@ const AboutPageCommonCode: React.FC<CommonComponentProps> = ({ sectionName, sect
         <CKEditor
           editor={ClassicEditor}
           data={inputData.description}
-          onChange={(event, editor) => {
+          onChange={(_event, editor) => {
             const data = editor.getData();
             const plainText = data.replace(/<[^>]*>/g, "").trim();
             console.log(event);

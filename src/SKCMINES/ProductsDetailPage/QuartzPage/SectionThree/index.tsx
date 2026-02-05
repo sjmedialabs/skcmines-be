@@ -189,7 +189,7 @@ const QuartzSectionThree: React.FC = () => {
             <CKEditor
               editor={ClassicEditor}
               data={sectionTwo.description}
-              onChange={(event, editor) => {
+              onChange={(_event, editor) => {
                 const data = editor.getData();
                 setSectionTwo({ ...sectionTwo, description: data });
               }}
@@ -257,7 +257,7 @@ const QuartzSectionThree: React.FC = () => {
         <CKEditor
           editor={ClassicEditor}
           data={currentSub?.subProductdescription || ""}
-          onChange={(event, editor) => {
+          onChange={(_event, editor) => {
             const data = editor.getData();
             const plainText = data.replace(/<[^>]*>/g, "").trim();
 

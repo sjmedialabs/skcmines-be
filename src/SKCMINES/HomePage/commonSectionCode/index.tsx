@@ -187,7 +187,7 @@ const CommonComponetCodeEl: React.FC<CommonComponentProps> = ({ sectionName, sec
         <CKEditor
           editor={ClassicEditor}
           data={inputData.discription}
-          onChange={(event, editor) => {
+          onChange={(_event, editor) => {
             console.log("CKEditor Event:", event);
             const data = editor.getData();
             const plainText = data.replace(/<[^>]*>/g, "").trim();

@@ -169,7 +169,7 @@ const ProductsPageSectionOne: React.FC = () => {
             <CKEditor
               editor={ClassicEditor}
               data={inputData.subTitle}
-              onChange={(event, editor) => {
+              onChange={(_event, editor) => {
                 const data = editor.getData();
                 const plainText = data.replace(/<[^>]*>/g, "").trim();
                 console.log(event)
