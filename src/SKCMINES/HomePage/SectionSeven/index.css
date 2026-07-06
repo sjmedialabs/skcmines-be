@@ -1,0 +1,26 @@
+.home-page-common-section-heading {
+  font-family: 'Roboto', sans-serif;
+  font-size: 25px;
+  font-weight: 400;
+  color: #000000;
+  text-align: center;
+}
+
+.update-common-button-styling {
+  height: 40px;
+  min-width: 120px;
+  background-color: blue;
+  border-width: 0px;
+  border-radius: 6px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #ffffff;
+  cursor: pointer;
+  padding: 0 16px;
+  transition: background-color 0.2s ease;
+}
+
+.update-common-button-styling:hover {
+  background-color: darkblue;
+}

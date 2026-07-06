@@ -19,6 +19,7 @@ const HomePageSectionThreeEl = lazy(() => import("./SKCMINES/HomePage/SectionThr
 const HomePageSectionFour = lazy(() => import("./SKCMINES/HomePage/SectionFour"));
 const HomePageSectionFive = lazy(() => import("./SKCMINES/HomePage/SectionFive"));
 const HomePageSectionSix = lazy(() => import("./SKCMINES/HomePage/SectionSix"));
+const HomePageSectionSeven = lazy(() => import("./SKCMINES/HomePage/SectionSeven"));
 
 // About Page Sections
 const AboutPageSectionOne = lazy(() => import("./SKCMINES/AboutPage/SectionOne"));
@@ -87,6 +88,7 @@ export default function App() {
             <Route path="/home/section4" element={<HomePageSectionFour />} />
             <Route path="/home/section5" element={<HomePageSectionFive />} />
             <Route path="/home/section6" element={<HomePageSectionSix />} />
+            <Route path="/home/section7" element={<HomePageSectionSeven />} />
 
             {/* About */}
             <Route path="/about/section1" element={<AboutPageSectionOne />} />

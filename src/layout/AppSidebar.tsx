@@ -27,7 +27,8 @@ const navItems: NavItem[] = [
       { name: "MICA", path: "/home/section3", pro: false },
       { name: "Quartz", path: "/home/section4", pro: false },
       { name: "Feldspar", path: "/home/section5", pro: false },
-      { name: "Clay(R&D)", path: "/home/section6", pro: false }
+      { name: "Clay(R&D)", path: "/home/section6", pro: false },
+      { name: "Certifications", path: "/home/section7", pro: false }
     ],
   },
   {
